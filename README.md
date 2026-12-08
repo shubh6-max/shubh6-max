@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubham-puranik87/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="mailto:puranikshubham87@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-334155?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="https://github.com/shubh6-max?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Explore_projects-334155?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/shubham-puranik87/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-536B50?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:puranikshubham87@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-536B50?style=flat-square&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://github.com/shubh6-max?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Explore_projects-536B50?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 ## Beyond the model.
@@ -40,35 +40,35 @@ My focus is turning complex data and business problems into practical tools: fro
 
 **AI & data science**
 
-![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-334155?style=flat-square&logo=scikitlearn&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-334155?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
+![Python](https://img.shields.io/badge/Python-536B50?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-536B50?style=flat-square&logo=scikitlearn&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-536B50?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-536B50?style=flat-square)
 
 **Data & infrastructure**
 
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
-![Snowflake](https://img.shields.io/badge/Snowflake-334155?style=flat-square&logo=snowflake&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-334155?style=flat-square&logo=supabase&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-536B50?style=flat-square)
+![Snowflake](https://img.shields.io/badge/Snowflake-536B50?style=flat-square&logo=snowflake&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-536B50?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-536B50?style=flat-square&logo=supabase&logoColor=white)
 
 **Applications & automation**
 
-![Streamlit](https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white)
-![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-334155?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST_APIs-334155?style=flat-square)
-![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-536B50?style=flat-square&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-536B50?style=flat-square&logo=react&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-536B50?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-536B50?style=flat-square)
+![Git](https://img.shields.io/badge/Git-536B50?style=flat-square&logo=git&logoColor=white)
 
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/shubh6-max"><img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubh6-max&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=2496a8&amp;icon_color=2496a8&amp;text_color=64748b" /></a>
-  <a href="https://github.com/shubh6-max?tab=repositories"><img width="48%" alt="Top repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubh6-max&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=2496a8&amp;text_color=64748b" /></a>
+  <a href="https://github.com/shubh6-max"><img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubh6-max&amp;show_icons=true&amp;bg_color=f5f3ed&amp;hide_border=true&amp;title_color=536b50&amp;icon_color=536b50&amp;text_color=41483e" /></a>
+  <a href="https://github.com/shubh6-max?tab=repositories"><img width="48%" alt="Top repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubh6-max&amp;layout=compact&amp;bg_color=f5f3ed&amp;hide_border=true&amp;title_color=536b50&amp;text_color=41483e" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/shubh6-max"><img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shubh6-max&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=57d9e8&amp;point=79a8ff&amp;area=true&amp;hide_border=true" /></a>
+  <a href="https://github.com/shubh6-max"><img width="98%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shubh6-max&amp;bg_color=f5f3ed&amp;color=41483e&amp;line=536b50&amp;point=82947b&amp;area=true&amp;hide_border=true" /></a>
 </p>
 
 <sub>Activity cards reflect publicly available GitHub data. Repository language breakdown is not a measure of proficiency.</sub>
