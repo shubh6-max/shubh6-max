@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @shubh6-max
-- 👀 I’m interested in ...Data Science project
-- 🌱 I’m currently working as ...Data Scientist
-- 💞️ I’m looking to collaborate on ...Data Science,Machine Learning 
-- 📫 How to reach me ...puranikshubham87@outlook.com
+# Hi, I'm Shubham Puranik 👋
 
-<!---
-shubh6-max/shubh6-max is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a data scientist who builds machine learning models, data pipelines, and tools for working with documents and structured data.
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [Snowflake ETL Chatbot](https://github.com/shubh6-max/ETL_TOOL) | A Streamlit app for uploading and cleaning CSVs, transforming data with Snowflake Cortex, and saving results to Snowflake tables. |
+| [Document Insight Extractor](https://github.com/shubh6-max/Document_analyser) | A Streamlit app that uses a locally hosted Llama model to summarize PDFs and text files and answer questions about them. |
+| [House Price Prediction](https://github.com/shubh6-max/House_prediction_Linear_regression) | A Kaggle project that compares linear regression, Ridge, and Lasso to predict house prices. |
+
+I’m open to collaborating on data science and machine learning projects. Reach me at [puranikshubham87@outlook.com](mailto:puranikshubham87@outlook.com).
